@@ -10,6 +10,7 @@ public class Const {
     public static final String SUPERPUESTO = "+";
 
     public static final String NIVELES =
+            //Nivel 0
             "Primer empuje\n"
             + "......\n"
             + "......\n"
@@ -17,6 +18,7 @@ public class Const {
             + "......\n"
             + "......\n"
             + "---\n"
+            //nivel 1
             + "Dos entregas\n"
             + ".......\n"
             + ".......\n"
@@ -25,6 +27,7 @@ public class Const {
             + ".......\n"
             + ".......\n"
             + "---\n"
+            // nivel 2
             + "Tres caminos\n"
             + "........\n"
             + "........\n"
