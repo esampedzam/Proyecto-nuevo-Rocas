@@ -38,11 +38,11 @@ public class Util {
                 }
                 try {
                     if (niveles.substring(posicion+1,posicion+2).equals("-")){
-                        postMapa = posicion;
+                        postMapa = posicion+1;
                     }
 
                 }catch (Exception e){
-                    postMapa = niveles.length()-1;
+                    postMapa = niveles.length();
                 }
 
             }
